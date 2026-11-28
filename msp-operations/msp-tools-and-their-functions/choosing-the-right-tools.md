@@ -24,4 +24,6 @@ The factors MSPs commonly compare include:
 
 Many MSPs begin with a small set of representative customers or noncritical endpoints. The team records the required outcome, the evidence produced, any boundary or exception, the person responsible for remediation, and the retest result. This makes different products easier to compare and prevents an attractive total score from hiding a failed security or removal control.
 
+For example, an MSP evaluating a replacement RMM may find that endpoint protection is included in the current agreement. Confirm which licences and alerting access end at renewal. On one authorized pilot device, verify that replacement protection reports to its console and that a test alert reaches the responsible queue. Include any overlap and transition work in the comparison, and keep coverage in place until the replacement has been verified.
+
 One example is the [RMM Evaluation Scorecard Template](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-evaluation-scorecard-template.html), a blank, vendor-neutral CSV and evidence workflow maintained by Nizlo. It covers inventory, monitoring, patching, automation, remote support, permissions, audit evidence, recovery, removal, and technician usability. The template is a starting structure rather than an endorsement of any product or a substitute for the MSP's own requirements.
